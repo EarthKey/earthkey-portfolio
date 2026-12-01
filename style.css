@@ -1442,7 +1442,7 @@ section[id] {
 .btn-primary { background: var(--forest-800); }          /* 白文字 × #1C5440 = 比8.8 */
 .btn-primary:hover { background: var(--forest-950); }
 .works-link { color: var(--forest-800); }                /* #1C5440 × 白 = 比8.8 */
-.card a[href="about.html"] { color: var(--forest-800) !important; }  /* index.html:194 のインライン指定 */
+.card a[href="about.html"], a.card[href="about.html"] span { color: var(--forest-800) !important; }  /* index.html:194 のインライン指定 */
 
 /* ── 乱れ: 似て非なる色 ──
    🔴 自動処方は #DCEFE3（ナビの輪郭）と #F2F8F3（フッターの文字）も白へ寄せろと言うが、
@@ -1828,4 +1828,29 @@ html[data-scrollui] .back-to-top.is-shown {
     max-width: 34em;
     margin-left: auto;
     margin-right: auto;
+}
+
+/* [card-link-all] カード全体を1つのリンクにする（2026-12-01 本人指示「サイトのボタンはすべて全体をクリック対象に」）。
+   カードの外枠を <a> にし、中のリンクは見た目だけの <span> に置き換えている（リンクの入れ子は不正なため）。 */
+a.card-link-all {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.card-link-all:hover .works-link,
+a.card-link-all:focus-visible .works-link,
+a.card-link-all:hover .theme-list span {
+    text-decoration: underline;
+}
+
+a.card-link-all:focus-visible {
+    outline: 2px solid var(--forest-500);
+    outline-offset: 4px;
+}
+
+a.card-link-all .theme-list span {
+    color: var(--forest-700);
+    font-weight: 700;
 }

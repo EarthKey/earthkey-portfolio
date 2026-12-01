@@ -62,3 +62,44 @@
   .upcoming-grid { grid-template-columns: 1fr; gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .stamp-page { scroll-behavior: auto; } .stamp-page * { transition: none; } }
+
+/* 2026-12-01 一覧ページ（カード）と商品ページ（紹介動画｜販売パネル）。生成: _docs/line-stamps/build_pages.py */
+.list-hero { padding: 64px 0 40px; }
+.list-hero > p:not(.eyebrow) { margin-top: 20px; max-width: 40em; line-height: 1.9; }
+.group-nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.group-nav a { border: 1px solid var(--forest-950); border-radius: 999px; padding: 8px 18px; font-size: .85rem; font-weight: 700; text-decoration: none; }
+.group-nav a:hover { background: var(--forest-100); }
+.stamp-group { padding: 40px 0 48px; border-top: 1px solid var(--forest-300); scroll-margin-top: 24px; }
+.group-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 24px; }
+.group-heading p { font-size: .9rem; }
+.stamp-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.stamp-card a { display: grid; gap: 8px; height: 100%; padding: 18px; background: #fff; border: 1px solid var(--forest-100); border-radius: 10px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.stamp-card a:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(11,41,28,.10); }
+.stamp-card img { width: 100%; max-width: 180px; height: auto; margin: 0 auto 6px; }
+.stamp-card strong { font-family: var(--font-display); font-size: 1.05rem; line-height: 1.45; }
+.stamp-card span { font-size: .8rem; color: var(--forest-800); }
+.stamp-card em { font-style: normal; font-size: .82rem; font-weight: 700; color: var(--line-green-600, #047C35); margin-top: auto; }
+.breadcrumb { display: flex; flex-wrap: wrap; gap: 10px; font-size: .8rem; padding: 24px 0 8px; }
+.product-layout { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 48px; align-items: start; padding: 16px 0 48px; }
+.promo-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #111; border-radius: 14px; }
+.promo-video--pending { aspect-ratio: 9 / 16; display: grid; place-items: center; background: var(--forest-100); border-radius: 14px; }
+.video-note { font-size: .75rem; margin-top: 10px; }
+.store-panel { background: #fff; border: 1px solid var(--forest-100); border-radius: 14px; padding: 32px; }
+.store-main { width: 160px; height: auto; margin-bottom: 16px; }
+.store-panel h1 { font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.4; }
+.spec { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 18px 0 0; }
+.spec li { background: var(--forest-100); border-radius: 4px; padding: 4px 12px; font-size: .8rem; font-weight: 700; }
+.store-desc { margin-top: 18px !important; line-height: 1.9; }
+.sticker-preview { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.sticker-preview li { background: var(--forest-50); border-radius: 8px; padding: 6px; }
+.sticker-preview img { width: 100%; height: auto; display: block; }
+.line-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; padding: 18px 24px; border-radius: 8px; background: var(--line-green-600, #047C35); color: #fff !important; font-weight: 700; font-size: 1.05rem; text-decoration: none; }
+.line-button:hover { filter: brightness(1.08); }
+.store-note { font-size: .75rem; margin-top: 12px !important; }
+@media (max-width: 760px) {
+  .product-layout { grid-template-columns: 1fr; gap: 24px; }
+  .promo-video { max-width: 420px; width: 100%; margin: 0 auto; }
+  .store-panel { padding: 22px; }
+  .stamp-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .stamp-card a { padding: 12px; }
+}
