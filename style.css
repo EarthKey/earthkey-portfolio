@@ -1524,6 +1524,9 @@ section[id] {
 }
 
 .works-card.works-card-line {
+    display: block;
+    color: inherit;
+    text-decoration: none;
     border: 2px solid var(--line-green);
     background: linear-gradient(180deg, var(--line-green-50) 0%, #FFFFFF 55%);
     box-shadow: 0 10px 28px -14px rgba(6, 199, 85, 0.45);
@@ -1548,8 +1551,14 @@ section[id] {
     font-weight: 700;
 }
 
-.works-card-line .works-link:hover {
+.works-card-line:hover .works-link,
+.works-card-line:focus-visible .works-link {
     text-decoration: underline;
+}
+
+.works-card-line:focus-visible {
+    outline: 2px solid var(--line-green-600);
+    outline-offset: 4px;
 }
 
 .works-gif-row {
