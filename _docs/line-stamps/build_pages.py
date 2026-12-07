@@ -62,6 +62,9 @@ def build_media(p):
     src = Path(p.get("video_src", ""))
     video = d / "promo.mp4"
     poster = d / "poster.webp"
+    if not src.is_file():
+        # 2026-12-07: 元動画の移動で video_src が切れ、旧版が黙って残り続けた。切れたら必ず知らせる
+        print(f"WARNING video_src が見つからない（{p['slug']}）: {src}")
     if src.exists() and (not video.exists() or src.stat().st_mtime > video.stat().st_mtime):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", "scale=720:-2", "-c:v", "libx264",
                         "-preset", "slow", "-crf", "26", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
