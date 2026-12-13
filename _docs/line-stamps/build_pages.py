@@ -33,7 +33,7 @@ def store_url(p):
 
 
 def credit(p):
-    if p["group"] == "noa":
+    if p["slug"].startswith("noa"):
         return ("あけじまDさんの作品「NOA / Ninja Otome by Akezie」を題材にした非公式ファンアートです。"
                 "作者から商用利用できることを直接確認しています。")
     if p["slug"].startswith("kitan"):
@@ -46,6 +46,9 @@ def build_media(p):
     d = ASSETS / p["slug"]
     d.mkdir(parents=True, exist_ok=True)
     main = d / "main.png"
+    if not main.exists() and p.get("zip") and Path(p["zip"]).exists():
+        with zipfile.ZipFile(p["zip"]) as z:
+            main.write_bytes(z.read("main.png"))
     if not main.exists():
         url = f"https://stickershop.line-scdn.net/stickershop/v1/product/{p['id']}/LINEStorePC/main.png"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -94,7 +97,7 @@ def head(title, desc, canonical, og_image, depth):
 def video_block(p, has_video):
     if not has_video:
         return '<div class="promo-video promo-video--pending"><p>紹介動画は準備中です。</p></div>'
-    note = f'<p class="video-note">声：月蝕綺譚の{e(p["voices"])}（合成音声・二次創作）</p>' if p.get("voices") else ""
+    note = f'<p class="video-note">声：{e(p.get("voices_of", "月蝕綺譚の"))}{e(p["voices"])}（合成音声・二次創作）</p>' if p.get("voices") else ""
     return (f'<div class="promo-video"><video controls playsinline preload="metadata" '
             f'poster="../../assets/line-stamps/{p["slug"]}/poster.webp" width="720" height="1280">'
             f'<source src="../../assets/line-stamps/{p["slug"]}/promo.mp4" type="video/mp4">'
