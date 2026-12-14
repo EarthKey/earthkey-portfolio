@@ -96,10 +96,17 @@
 .line-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; padding: 18px 24px; border-radius: 8px; background: var(--line-green-600, #047C35); color: #fff !important; font-weight: 700; font-size: 1.05rem; text-decoration: none; }
 .line-button:hover { filter: brightness(1.08); }
 .store-note { font-size: .75rem; margin-top: 12px !important; }
+.oa-panel { margin: 8px 0 40px; padding: 28px; border: 1px solid var(--forest-300); border-radius: 12px; background: #fff; }
+.oa-panel h2 { font-size: 1.15rem; }
+.oa-panel p { margin-top: 10px; line-height: 1.8; }
+.oa-panel .line-button { max-width: 420px; }
+.oa-inline { font-size: .85rem; margin-top: 16px !important; }
+.oa-inline a { font-weight: 700; }
 @media (max-width: 760px) {
   .product-layout { grid-template-columns: 1fr; gap: 24px; }
   .promo-video { max-width: 420px; width: 100%; margin: 0 auto; }
   .store-panel { padding: 22px; }
+  .oa-panel { padding: 22px; }
   .stamp-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .stamp-card a { padding: 12px; }
 }

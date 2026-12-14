@@ -18,6 +18,9 @@ DATA = json.loads((Path(__file__).parent / "products.json").read_text(encoding="
 ASSETS = SITE / "assets" / "line-stamps"
 PAGES = SITE / "line-stamps"
 SKIP_MEDIA = "--skip-media" in sys.argv
+# 公式LINE（2026-12-14 本人決定：スタンプ集に「新作のお知らせ」の入口として置く）
+LINE_OA = "https://lin.ee/yNWKHL4"
+CSS_VER = "20261214"
 PREVIEW_IDS = ["01", "02", "05", "08", "12", "16"]
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -88,7 +91,7 @@ def head(title, desc, canonical, og_image, depth):
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:type" content="website"><meta property="og:url" content="{canonical}">'
             f'<meta property="og:image" content="{og_image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
-            f'<link rel="stylesheet" href="{up}style.css"><link rel="stylesheet" href="{up}line-stamps/style.css">{FONTS}</head>')
+            f'<link rel="stylesheet" href="{up}style.css"><link rel="stylesheet" href="{up}line-stamps/style.css?v={CSS_VER}">{FONTS}</head>')
 
 
 def video_block(p, has_video):
@@ -118,7 +121,8 @@ def product_page(p, has_video, has_previews):
             f'<ul class="spec"><li>{e(p["kind"])}</li><li>全{p["count"]}種</li><li>{p["price"]}円</li></ul>'
             f'<p class="store-desc">{e(p["desc"])}</p>{prev}'
             f'<a class="line-button" href="{store_url(p)}" target="_blank" rel="noopener noreferrer">LINE STOREで買う <span aria-hidden="true">↗</span><span class="sr-only">（新しいタブ）</span></a>'
-            f'<p class="store-note">購入・ダウンロードはLINE STOREで行います。価格はLINE STOREの表示が正です。</p></section></div>'
+            f'<p class="store-note">購入・ダウンロードはLINE STOREで行います。価格はLINE STOREの表示が正です。</p>'
+            f'<p class="oa-inline">新作スタンプのお知らせは<a href="{LINE_OA}" target="_blank" rel="noopener noreferrer">公式LINE<span class="sr-only">（新しいタブ）</span></a>で届けます。</p></section></div>'
             f'<aside class="fan-note"><p>{e(credit(p))}</p></aside></main>'
             f'<footer class="stamp-footer"><a href="../">LINEスタンプ集へ戻る</a><a href="/">アースキー / earthkey.me</a></footer></body></html>')
     return head(title, p["desc"], canonical, og, 2) + body
@@ -141,6 +145,9 @@ def list_page(status):
             f'<h1>好きな仲間を、<br>いつもの会話に。</h1><p>アースキーが制作した、販売中のLINEスタンプ{len(DATA["products"])}点。'
             f'気になるスタンプを選ぶと、紹介動画とLINE STOREへの入口が並んだページが開きます。</p>'
             f'<nav class="group-nav" aria-label="種類から選ぶ">{nav}</nav></section>{"".join(sec)}'
+            f'<section class="oa-panel" aria-labelledby="oa-h"><h2 id="oa-h">新作スタンプのお知らせを受け取る</h2>'
+            f'<p>新しいスタンプが出たら、公式LINEでお知らせします。</p>'
+            f'<a class="line-button" href="{LINE_OA}" target="_blank" rel="noopener noreferrer">公式LINEを友だち追加 <span aria-hidden="true">↗</span><span class="sr-only">（新しいタブ）</span></a></section>'
             f'<aside class="fan-note"><p>いずれも非公式のファンアートです。クリプトニンジャ（NinjaDAO）・月蝕綺譚・NOA（あけじまDさん）の各ガイドラインに沿って制作しています。</p>'
             f'<p>商品の内容・販売条件は各LINE STOREの商品ページでご確認ください。</p></aside></main>'
             f'<footer class="stamp-footer"><a href="/works/">作品一覧へ戻る</a><a href="/">アースキー / earthkey.me</a></footer></body></html>')
