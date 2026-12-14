@@ -1890,3 +1890,35 @@ a.card-link-all .theme-list span {
     color: var(--forest-700);
     font-weight: 700;
 }
+
+/* ══ EarthKeyの声カード（2026-12-14 新設）══
+   見本動画の書斎のランプの色（琥珀）を、LINEカードの緑・教材カードの朱と同じ型で当てる。
+   色はこのカードの中だけで使う。#7A4A1E × 白 = 比 約8.6 */
+.works-card.works-card-voice {
+    border: 2px solid #C48A3F;
+    background: linear-gradient(180deg, #FBF3E6 0%, #FFFFFF 55%);
+    box-shadow: 0 10px 28px -14px rgba(160, 100, 30, 0.45);
+}
+.works-card-voice .works-inner { align-items: flex-start; }
+.works-card-voice .works-tag { background: #7A4A1E; color: #FFFFFF; }
+.works-card-voice h4 { color: #7A4A1E; }
+#voice { scroll-margin-top: 110px; }      /* earthkey.me/#voice で着地したとき固定ヘッダーに見出しが隠れないように（section[id] と同じ値） */
+.works-card-voice .works-link {
+    display: inline-block;
+    padding: 8px 0;                           /* スマホのタップ領域を広げる */
+    color: #7A4A1E;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.works-card-voice .works-link:focus-visible { outline: 2px solid #7A4A1E; outline-offset: 3px; border-radius: 4px; }
+.works-card-voice .works-voice-note { font-size: .85rem; color: #5B4632; margin-top: 10px; }
+.works-voice-frame { flex: 1 1 280px; max-width: 360px; min-width: 0; margin-inline: auto; }  /* 縦積みになったとき中央へ */
+.works-voice-frame video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 10px;
+    border: 3px solid #8A5A2B;               /* 動画の中の木の額縁に合わせた縁 */
+    background: #1E140C;
+}
