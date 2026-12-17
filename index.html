@@ -7,398 +7,254 @@
     <title>アースキー / 現役病院薬剤師 × AIクリエイター</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>" />
     <meta property="og:title" content="アースキー / 現役病院薬剤師 × AIクリエイター" />
-    <meta property="og:description" content="医療 × AI × DAO の交差点から発信する" />
+    <meta property="og:description" content="病院薬剤師のアースキーが、現場目線のAI活用ノートや、ゲーム、AIボイスの作品を紹介します。" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://earthkey.me/" />
     <meta property="og:image" content="https://earthkey.me/assets/icons/AI_DAO_header2026.jpeg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="アースキー / 現役病院薬剤師 × AIクリエイター" />
-    <meta name="twitter:description" content="医療 × AI × DAO の交差点から発信する" />
+    <meta name="twitter:description" content="病院薬剤師のアースキーが、現場目線のAI活用ノートや、ゲーム、AIボイスの作品を紹介します。" />
     <meta name="twitter:image" content="https://earthkey.me/assets/icons/AI_DAO_header2026.jpeg" />
-    <link rel="stylesheet" href="./style.css?v=20261214b" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
-
-    <!-- 「TOPへ戻る」をスクロール後にだけ出すための印。JS無効なら印が立たず、従来どおり常時表示になる。 -->
-    <script>document.documentElement.dataset.scrollui = "1";</script>
-    <script src="assets/material-tracking.js" defer></script>
+    <meta name="description" content="病院薬剤師のアースキーが、現場目線のAI活用ノートや、ゲーム、AIボイスの作品を紹介します。" />
+    <link rel="stylesheet" href="./assets/css/home.css?v=20261217" />
     <script src="assets/short-diagrams.js?v=3" defer></script>
 </head>
 
 <body id="top">
-    <div class="forest-bg">
-        <main class="page-content">
+    <a class="skip" href="#main">本文へ移動</a>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0">
+        <defs>
+            <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+            <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+            <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+            <symbol id="wave" viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-16v20m4-15v10m4-13v16m4-11v6"/></symbol>
+            <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2v15"/></symbol>
+        </defs>
+    </svg>
 
-            <header class="site-header">
-                <div class="container site-header-inner">
-                    <a href="#top" class="site-brand" aria-label="ページ上部へ戻る">
-                        <span class="site-brand-icon" aria-hidden="true">💊</span>
-                        <span class="site-brand-copy">
-                            <span class="site-brand-title">アースキー</span>
-                            <span class="site-brand-subtitle">現役病院薬剤師 × AIクリエイター</span>
-                        </span>
+    <header class="masthead">
+        <div class="wrap">
+            <a class="brand" href="#top" aria-label="EarthKey トップへ">
+                <span class="capsule" aria-hidden="true"></span>EarthKey
+            </a>
+            <nav aria-label="メイン">
+                <a href="#works">代表作</a>
+                <a href="#voice">AIボイス</a>
+                <a href="#about" class="nav-about">プロフィール</a>
+                <a href="#contact" class="nav-contact" aria-label="お問い合わせ">
+                    <svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span>お問い合わせ</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="wrap hero">
+            <div class="intro">
+                <p class="kicker" lang="en">Pharmacy &amp; AI</p>
+                <h1>病院薬剤師の<br><em>AI活用</em>ノート。</h1>
+                <p class="lead">病院薬剤師のアースキーです。<br>議事録づくり、どこまでAIに任せる？<br>病院の現場で試したことを書いています。</p>
+                <div class="actions">
+                    <a class="button primary" href="https://earthkey.substack.com/?utm_source=earthkey_lp" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" aria-hidden="true"><use href="#book"/></svg>Substackで無料で読む
+                        <svg class="icon out" aria-hidden="true"><use href="#external"/></svg>
                     </a>
-                    <nav class="main-nav" aria-label="メインナビゲーション">
-                        <a href="#top">Home</a>
-                        <a href="#about">About</a>
-                        <a href="#works">Works</a>
-                        <a href="blog/index.html">Blog</a>
-                        <a href="card/">名刺</a>
-                    </nav>
+                    <a class="button" href="https://elevenlabs.io/voices/n61r6IkTIbpiFHT4Glr8" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" aria-hidden="true"><use href="#wave"/></svg>ElevenLabsで声を聴く
+                        <svg class="icon out" aria-hidden="true"><use href="#external"/></svg>
+                    </a>
                 </div>
-            </header>
-
-            <div class="page-sections">
-
-                <!-- Hero -->
-                <section class="hero-section hero-section--home">
-                    <img src="./assets/icons/AI_DAO_header2026.jpeg" alt="薬剤師×AI×DAO"
-                        style="width:100%;max-width:720px;border-radius:12px;" />
-                    <h2>医療 × AI × DAO の交差点から発信する</h2>
-                    <div class="hero-badges">
-                        <span class="hero-badge">💊 現役病院薬剤師</span>
-                        <span class="hero-badge">🤖 AIクリエイター</span>
-                        <span class="hero-badge">🥷 NinjaDAO</span>
-                    </div>
-                    <p>現場の困りごとを観察して言語化する、病院薬剤師です。<br>「明日ひとつだけ安全に試せる」AIの使い方を、Substack・X・YouTubeで届けています。</p>
-                    <section class="video-resources" id="video-resources" aria-labelledby="video-resources-title">
-                        <h3 id="video-resources-title">動画の図解・制作の記録</h3>
-                        <ul class="video-resources-list" id="latest-short-diagrams">
-                            <li>
-                                <a href="https://substack.com/@earthkey/note/c-386996189">
-                                    <span class="video-resources-date"><time datetime="2026-11-16">11月16日</time> 朝</span>
-                                    <span class="video-resources-name">医療AIに何を頼む？ 今日は下書き一つに絞る</span>
-                                    <span class="video-resources-action">図解を見る <span aria-hidden="true">→</span></span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://substack.com/@earthkey/note/c-386996664">
-                                    <span class="video-resources-date"><time datetime="2026-11-16">11月16日</time> 昼</span>
-                                    <span class="video-resources-name">伸びない日の物差しを一つに｜ボアリング戦略</span>
-                                    <span class="video-resources-action">図解を見る <span aria-hidden="true">→</span></span>
-                                </a>
-                            </li>
-                        </ul>
-                        <a class="video-resources-archive-link" href="./short-diagrams/">過去の図解一覧を見る <span aria-hidden="true">→</span></a>
-                    </section>
-                    <div class="hero-actions">
-                        <a href="https://earthkey.substack.com/?utm_source=earthkey_lp" target="_blank"
-                            rel="noopener noreferrer" class="btn-primary">📥 Substackで無料で読む</a>
-                        <a href="https://x.com/EarthGigantea" target="_blank" rel="noopener noreferrer"
-                            class="btn-secondary">𝕏 をフォロー</a>
-                    </div>
-                </section>
-
-                <!-- 発信チャンネル（主: Substack／従: X・YouTube。2026-10-28） -->
-                <section class="section container">
-                    <h3 class="text-center mb-8 section-header-styled">発信チャンネル</h3>
-                    <div class="channel-grid channel-grid-main">
-                        <a href="https://earthkey.substack.com/?utm_source=earthkey_lp" target="_blank"
-                            rel="noopener noreferrer" class="channel-card channel-card-main">
-                            <span class="channel-icon">📥</span>
-                            <h4>Substack</h4>
-                            <p>メールで届く本編。現場の観察と、AIを学ぶ過程を書いています</p>
-                            <span class="channel-cta">無料で読む →</span>
-                        </a>
-                        <a href="https://x.com/EarthGigantea" target="_blank" rel="noopener noreferrer"
-                            class="channel-card">
-                            <span class="channel-icon">𝕏</span>
-                            <h4>X</h4>
-                            <p>日々の観察と、AIを試した記録</p>
-                        </a>
-                        <a href="https://www.youtube.com/@CureRain" target="_blank" rel="noopener noreferrer"
-                            class="channel-card">
-                            <span class="channel-icon">▶</span>
-                            <h4>YouTube</h4>
-                            <p>AI薬剤師と学ぶ、動画とポッドキャスト</p>
-                        </a>
-                    </div>
-
-                    <div class="channel-video channel-video-intro">
-                        <p class="channel-video-label">自己紹介動画（75秒）</p>
-                        <div class="channel-video-frame channel-video-frame-vertical">
-                            <video controls playsinline preload="none"
-                                poster="assets/lp-intro/lp-intro-poster.jpg"
-                                aria-label="病院薬剤師アースキーの自己紹介動画。音声と字幕つき、約75秒">
-                                <source src="assets/lp-intro/lp-intro.mp4" type="video/mp4">
-                                <a href="assets/lp-intro/lp-intro.mp4">自己紹介動画（mp4）を開く</a>
-                            </video>
-                        </div>
-                    </div>
-
-                    <!-- よく見られている動画（2026-12-14 本人選定。ロンド12/13集計の再生上位から。入れ替えは手で） -->
-                    <div class="channel-video channel-video-picks">
-                        <p class="channel-video-label">よく見られている動画</p>
-                        <div class="channel-picks">
-                            <figure class="channel-pick channel-pick-short">
-                                <div class="channel-video-frame channel-video-frame-vertical">
-                                    <iframe src="https://www.youtube-nocookie.com/embed/dGVvjLBYzS4"
-                                        title="どのスタンプで返す？宇迦とおとの言い合い｜NOA LINEスタンプ" loading="lazy"
-                                        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                                </div>
-                                <figcaption>どのスタンプで返す？｜NOA LINEスタンプ</figcaption>
-                            </figure>
-                            <figure class="channel-pick">
-                                <div class="channel-video-frame">
-                                    <iframe src="https://www.youtube-nocookie.com/embed/D8AeSZH4NYY"
-                                        title="マンジャロは出荷停止？入荷停止のお知らせ・薬価・韓国の規制を公的資料で整理【病院薬剤師】" loading="lazy"
-                                        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                                </div>
-                                <figcaption>マンジャロは出荷停止？公的資料で整理【病院薬剤師】</figcaption>
-                            </figure>
-                        </div>
-                    </div>
-
-                    <div class="channel-video">
-                        <p class="channel-video-label">YouTubeの新しい動画</p>
-                        <div class="channel-video-frame">
-                            <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUZJxhrImPZKKjtUGoapUoYg"
-                                title="アースキー AI薬剤師と学ぶ（YouTube）の新しい動画" loading="lazy"
-                                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                    </div>
-
-                    <p class="channel-others">
-                        <span class="channel-others-label">ほかの場所</span>
-                        <a href="https://note.com/rain_cure" target="_blank" rel="noopener noreferrer">note</a>
-                        <a href="https://open.spotify.com/show/7LGLjfiuN0KRHUEuDtuksG" target="_blank"
-                            rel="noopener noreferrer">Podcast（Spotify）</a>
-                        <a href="https://www.instagram.com/earthkey_ph_blogger/" target="_blank"
-                            rel="noopener noreferrer">Instagram</a>
-                        <a href="https://www.threads.com/@earthkey_ph_blogger" target="_blank"
-                            rel="noopener noreferrer">Threads</a>
-                    </p>
-                </section>
-
-                <!-- Works -->
-                <section id="works" class="section container">
-                    <h3 class="text-center mb-8 section-header-styled">Works</h3>
-                    <!-- クリプトニンジャ はじめてのAIイラスト（Brain教材。文面は works/index.html と同じ） -->
-                    <a href="https://brmk.io/camtep" target="_blank" rel="noopener noreferrer" class="card works-card works-card-featured works-card-product card-link-all" style="margin-bottom: 24px;">
-                        <div class="works-inner">
-                            <div class="works-text">
-                                <p class="works-tag works-tag-featured">🥷 AI創作教材</p>
-                                <h4>クリプトニンジャ はじめてのAIイラスト</h4>
-                                <p>好きなキャラと場面を日本語で伝え、静止画用のプロンプトを取り出すための教材です。</p>
-                                <p>本編43キャラと同伴3キャラの辞書を収録。スキルの登録から、画風・構図の指定、画像生成サービスへ渡す手順を紹介します。</p>
-                                <span class="works-link works-link-featured">詳細・購入（Brain） →</span>
-                            </div>
-                            <div class="works-thumb">
-                                <span>
-                                    <img src="https://image.brain-market.com/store/a68116b4672704f9ed59d46792f45599.png"
-                                        width="1280" height="670" loading="lazy" alt="クリプトニンジャ はじめてのAIイラストの販売サムネイル">
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-
-                    <!-- トリッカフラワー -->
-                    <a href="https://torika-flower-site.earthkey.workers.dev/" target="_blank" rel="noopener noreferrer" class="card works-card card-link-all" style="margin-bottom: 24px;">
-                        <div class="works-inner">
-                            <div class="works-text">
-                                <p class="works-tag">🎮 ブラウザゲーム</p>
-                                <h4>トリッカフラワー 〜咲耶の里と薬草の祠〜</h4>
-                                <p>薬草を集めて処方を組み立てるブラウザゲーム。CryptoNinjaのキャラクターたちが暮らす里を舞台に、季節ごとのステージを巡りながら生薬と漢方に触れられる構成にしています。</p>
-                                <span
-                                    class="works-link">サイトを見る →</span>
-                            </div>
-                            <div class="works-thumb">
-                                <span>
-                                    <img src="https://torika-flower-site.earthkey.workers.dev/assets/ogp.png" loading="lazy"
-                                        alt="トリッカフラワー 〜咲耶の里と薬草の祠〜">
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-
-                    <!-- LINEスタンプ集（販売中の全セットを1つの一覧へ） -->
-                    <a href="line-stamps/" class="card works-card works-card-line" aria-labelledby="top-line-stamps-link-label" style="margin-bottom: 24px;">
-                        <div class="works-inner">
-                            <div class="works-text">
-                                <p class="works-tag">LINEスタンプ</p>
-                                <h4>LINEスタンプ集（販売中14セット）</h4>
-                                <p>CryptoNinjaの動くスタンプ4セット、NOAのピクセルアニメ、12月発売のクリスマス編7セット。販売中のスタンプを、1つの一覧から選べます。</p>
-                                <span id="top-line-stamps-link-label" class="works-link">LINEスタンプ集を見る →</span>
-                            </div>
-                            <div class="works-thumb">
-                                <div class="works-gif-row">
-                                    <img src="assets/koka-stamp/sakuya_loop.gif" loading="lazy" alt="甲賀の咲耶が動くアニメーションスタンプ">
-                                    <img src="assets/line-stamps/koka-xmas/main.png" loading="lazy" alt="クリスマス編 甲賀クランのスタンプ">
-                                    <img src="assets/line-stamps/kitan-12-xmas/main.png" loading="lazy" alt="クリスマス編 月蝕綺譚のスタンプ">
-                                    <img src="assets/line-stamps/noa-pixel/main.png" loading="lazy" alt="NOA ピクセルアニメスタンプ">
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-
-                    <!-- EarthKeyの声（ElevenLabs ボイスライブラリ。2026-12-14 追加・見本は本人の声から作ったAIボイスの「ふたたび、トワへ」）
-                         記事・配信からは earthkey.me/#voice で案内する。クリック計測はしない（プライバシー表記「解析を使っていない」と揃える・三者監査 1214） -->
-                    <div id="voice" class="card works-card works-card-voice" style="margin-bottom: 24px;">
-                        <div class="works-inner">
-                            <div class="works-text">
-                                <p class="works-tag">🎙 AIボイス</p>
-                                <h4>EarthKeyの声（ElevenLabs）</h4>
-                                <p>ElevenLabsは、AIで声をつくる海外のサービスです。わたしの声をもとに作った日本語のAIボイス（低く落ち着いた、物語向きの声）を、ElevenLabsのボイスライブラリで公開しています。</p>
-                                <p>見本は、このAIボイスで朗読した「ふたたび、トワへ」（約56秒・字幕つき）。はじめて迎えたCNPのトワの話です。</p>
-                                <a href="https://elevenlabs.io/voices/n61r6IkTIbpiFHT4Glr8" target="_blank" rel="noopener noreferrer" class="works-link">ElevenLabsで声を聞く →</a>
-                                <p class="works-voice-note">ログインなしで試聴できます。ボイスライブラリで「EarthKey」と検索しても見つかります。この動画はアースキーの制作で、ElevenLabs・CNPの公式動画ではありません。</p>
-                            </div>
-                            <div class="works-thumb works-voice-frame">
-                                <video controls playsinline preload="none"
-                                    poster="assets/voice/towa-voice-poster.jpg"
-                                    aria-label="EarthKeyの声の見本「ふたたび、トワへ」。字幕つき、約56秒">
-                                    <source src="assets/voice/towa-voice-sample.mp4" type="video/mp4">
-                                    <a href="assets/voice/towa-voice-sample.mp4">見本の動画（mp4）を開く</a>
-                                </video>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="text-center" style="margin-top: 20px;">
-                        <a href="works/index.html" style="color: #ffffff; font-weight: bold; font-size: 1.15rem;">実績一覧を見る →</a>
-                    </div>
-                </section>
-
-                <!-- About -->
-                <section id="about" class="section container">
-                    <h3 class="text-center mb-8 section-header-styled">About</h3>
-                    <a href="about.html" class="card text-center card-link-all">
-                        <p class="about-summary">
-                            現役病院薬剤師。AIツールを日常的に実践・検証しながら発信しています。<br>
-                            NinjaDAOコミュニティで活動中。医療 × AI × DAO を軸に情報発信。
-                        </p>
-                        <div style="margin-top: 20px;">
-                            <span style="color: var(--forest-500); font-weight: bold;">もっと詳しく →</span>
-                        </div>
-                    </a>
-                </section>
-
-                <!-- STORY -->
-                <section id="story" class="section container">
-                    <h3 class="text-center mb-8 section-header-styled">STORY</h3>
-                    <div class="card story-card">
-                        <p>情報発信を始めたのは、現場で感じた「もどかしさ」がきっかけでした。</p>
-                        <p>病院薬剤師として働く中で、医療従事者が事務作業に追われ、患者さんと向き合う時間が削られていく現実を目の当たりにしました。</p>
-                        <p class="story-highlight">「AIがあれば、この現状を変えられるかもしれない。」</p>
-                        <p>そう確信してから、AIツールを実践・検証しながら発信を続けています。NinjaDAOとの出会いが、AI×創作という新しい可能性を開いてくれました。</p>
-                        <p class="story-closing">医療 × AI × DAO。この3つの交差点から、現場目線の情報を届け続けること。それがアースキーとしての使命です。</p>
-                    </div>
-                </section>
-
-                <!-- Contact -->
-                <section id="contact" class="section container">
-                    <h3 class="text-center mb-8 section-header-styled">Contact</h3>
-                    <div class="grid-2">
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSebg3fvqJ4oOa0N0TdjCHtpiNYXuc8npVpRDbAmGXsQX_zgVQ/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="card text-center card-link-all">
-                            <h4 style="margin-bottom: 1rem; color: var(--forest-800); font-size: 1.25rem;">お問い合わせ</h4>
-                            <p style="color: #64748B; margin-bottom: 1.5rem;">AI活用やコンテンツ制作のご相談はこちらから。</p>
-                            <span class="btn-primary">
-                                お問い合わせフォーム
-                            </span>
-                        </a>
-                        <a href="https://x.com/EarthGigantea" target="_blank" rel="noopener noreferrer" class="card text-center card-link-all">
-                            <h4 style="margin-bottom: 1rem; color: var(--forest-800); font-size: 1.25rem;">X (Twitter)</h4>
-                            <p style="color: #64748B; margin-bottom: 1.5rem;">日々の発信・DMでのご連絡はXへ。</p>
-                            <span
-                                class="profu-link-btn"
-                                style="background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);">
-                                <span class="btn-icon">𝕏</span>
-                                <span>Xでフォローする</span>
-                            </span>
-                        </a>
-                    </div>
-                </section>
-
             </div>
 
-            <footer class="footer">
-                <p><a href="index.html">Home</a> | <a href="card/">デジタル名刺</a> | <a href="legal/tokutei.html">特定商取引法に基づく表記</a> | <a href="legal/privacy.html">プライバシーポリシー</a> | © EarthKey | AI
-                    Pharmacist × DAO</p>
-            </footer>
-        </main>
+            <!-- 名刺と同じプロフィール画像を円形の台紙に重ねる。 -->
+            <svg class="portrait" viewBox="0 0 540 450" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+                        <circle cx="2" cy="2" r="1.3" fill="#7db8a3"/>
+                    </pattern>
+                    <clipPath id="frame">
+                        <circle cx="270" cy="236" r="186"/>
+                        <rect width="540" height="310"/>
+                    </clipPath>
+                    <clipPath id="silhouette">
+                        <path d="M5 113Q17 117 43 108Q58 102 74 120Q78 72 108 57C135 5 238 6 284 51L318 78Q312 84 298 86L303 98L300 105Q307 121 300 148L290 156L279 174L279 199Q279 229 225 242L280 274L283 282L302 262Q297 247 305 233Q272 216 294 189Q304 176 323 185L387 231Q403 246 391 265Q379 285 351 270L332 281Q306 343 273 328L259 323L272 400H66Q68 381 85 368Q92 325 103 309L98 301L128 260Q137 249 170 238L142 222L131 224L106 201Q87 191 87 176L78 153Q66 180 27 170L49 139Q16 144 5 113ZM117 377L122 391L129 351Z" clip-rule="evenodd"/>
+                    </clipPath>
+                </defs>
+                <circle cx="270" cy="236" r="186" fill="#d5ece1"/>
+                <path d="M57 205h102v137H57zM357 44h98v98h-98z" fill="url(#dots)"/>
+                <ellipse cx="273" cy="232" rx="260" ry="97" transform="rotate(-24 273 232)" fill="none" stroke="#72ad9e" stroke-width="1.3"/>
+                <circle cx="50" cy="278" r="6" fill="#107567"/>
+                <g clip-path="url(#frame)">
+                    <image href="card/profile.jpg" width="400" height="400" transform="translate(71 9) scale(1.05)" clip-path="url(#silhouette)"/>
+                </g>
+                <g fill="#e77742">
+                    <path d="M98 66Q99 92 123 93Q99 94 98 120Q96 94 73 93Q96 92 98 66Z"/>
+                    <path d="M482 307Q483 327 503 328Q483 329 482 349Q481 329 461 328Q481 327 482 307Z"/>
+                    <circle cx="461" cy="106" r="7"/>
+                </g>
+                <g stroke="currentColor" fill="none" stroke-width="3" stroke-linecap="round">
+                    <path d="M59 116v14m-7-7h14M419 329v20m-10-10h20M127 373v16m-8-8h16"/>
+                    <path d="M418 182l8-21m8 32 19-14m-11 30 18-2"/>
+                </g>
+            </svg>
+        </div>
 
-        <a href="#top" class="back-to-top" aria-label="TOPへ戻る">
-            <span class="back-to-top-icon" aria-hidden="true">💊</span>
-            <span class="back-to-top-label">TOP</span>
-        </a>
+        <section id="works" class="wrap section" aria-labelledby="works-title">
+            <div class="section-head">
+                <h2 id="works-title">代表作<span lang="en">Selected Works</span></h2>
+                <a class="more" href="works/index.html">実績一覧を見る <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+            <div class="features">
+                <a class="card card-link-all" href="https://note.com/rain_cure/n/nb6329fca9355" target="_blank" rel="noopener noreferrer">
+                    <div class="cover"><img src="assets/gallery/about1.png" alt="" width="1024" height="1024"></div>
+                    <p class="category">現場ノート<span>note</span></p>
+                    <h3>議事録は、会議よりそのあとが長い <svg class="icon" aria-hidden="true"><use href="#external"/></svg></h3>
+                    <p>会議のあと、議事録をまとめる手間をどう減らすか。AIを使った方法を紹介します。</p>
+                </a>
+                <a class="card card-link-all" href="https://torika-flower-site.earthkey.workers.dev/" target="_blank" rel="noopener noreferrer">
+                    <div class="cover"><img src="assets/icons/LP.png" width="1536" height="1024" alt=""></div>
+                    <p class="category">ブラウザゲーム</p>
+                    <h3>トリッカフラワー <svg class="icon" aria-hidden="true"><use href="#external"/></svg></h3>
+                    <p>咲耶の里を巡って薬草を集め、処方を組み立てる。遊びながら生薬と漢方に触れるゲームです。</p>
+                </a>
+                <a class="card card-link-all" href="https://job-medley.com/tips/detail/28050/" target="_blank" rel="noopener noreferrer">
+                    <div class="cover"><img src="assets/icons/20251120-AIPH (5).png" width="2560" height="1440" alt=""></div>
+                    <p class="category">インタビュー<span>ジョブメドレー</span></p>
+                    <h3>病院薬剤師の働き方とAI <svg class="icon" aria-hidden="true"><use href="#external"/></svg></h3>
+                    <p>普段の仕事や、薬剤師としてAIをどう使っているか。ジョブメドレーの取材でお話ししました。</p>
+                </a>
+            </div>
+            <div class="other-works">
+                <a href="works/index.html#brain-products">AIイラスト教材（Brain）<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                <a href="/line-stamps/">LINEスタンプ集 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+        </section>
 
-        <div class="leaf-layer" id="leaf-layer"></div>
-    </div>
+        <section id="voice" aria-labelledby="voice-title">
+            <div class="wrap voice-layout">
+                <div>
+                    <h2 id="voice-title">私の声を、AIで。<span lang="en">AI Voice</span></h2>
+                    <p>私の声をもとに作ったAIボイス「EarthKey」をElevenLabsで公開しています。</p>
+                    <p>朗読は「ふたたび、トワへ」。初めて迎えたCNPのトワとの物語を、この声で読みました。</p>
+                    <a class="button" href="https://elevenlabs.io/voices/n61r6IkTIbpiFHT4Glr8" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" aria-hidden="true"><use href="#wave"/></svg>ElevenLabsで声を聴く
+                        <svg class="icon out" aria-hidden="true"><use href="#external"/></svg>
+                    </a>
+                </div>
+                <figure>
+                    <video controls playsinline preload="none" poster="assets/voice/towa-voice-poster.jpg"
+                        width="1280" height="720" aria-label="AIボイスの朗読「ふたたび、トワへ」字幕付き、約56秒">
+                        <source src="assets/voice/towa-voice-sample.mp4" type="video/mp4">
+                        <a href="assets/voice/towa-voice-sample.mp4">朗読動画を開く（MP4）</a>
+                    </video>
+                    <figcaption>「ふたたび、トワへ」 約56秒・字幕付き<br>アースキー制作。ElevenLabs・CNPの公式動画ではありません。</figcaption>
+                </figure>
+            </div>
+        </section>
 
-    <script>
-        (function () {
-            const leafLayer = document.getElementById('leaf-layer');
-            if (!leafLayer) return;
-            for (let i = 0; i < 20; i++) {
-                const leaf = document.createElement('div');
-                leaf.className = 'leaf';
-                leaf.style.left = (Math.random() * 100) + 'vw';
-                leaf.style.animationDelay = (Math.random() * 5) + 's';
-                leaf.style.animationDuration = (8 + Math.random() * 6) + 's';
-                leafLayer.appendChild(leaf);
-            }
-        })();
-    </script>
+        <section class="wrap section library" aria-labelledby="library-title">
+            <h2 id="library-title">動画と図解<span lang="en">Media</span></h2>
+            <details>
+                <summary>よく見られている動画</summary>
+                <div class="picks">
+                    <figure>
+                        <iframe src="https://www.youtube-nocookie.com/embed/dGVvjLBYzS4"
+                            title="どのスタンプで返す？宇迦とおとの言い合い｜NOA LINEスタンプ" loading="lazy"
+                            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <figcaption><a href="https://www.youtube.com/shorts/dGVvjLBYzS4">どのスタンプで返す？｜NOA LINEスタンプ</a></figcaption>
+                    </figure>
+                    <figure>
+                        <iframe src="https://www.youtube-nocookie.com/embed/D8AeSZH4NYY"
+                            title="マンジャロは出荷停止？入荷停止のお知らせ・薬価・韓国の規制を公的資料で整理【病院薬剤師】" loading="lazy"
+                            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <figcaption><a href="https://www.youtube.com/watch?v=D8AeSZH4NYY">マンジャロは出荷停止？公的資料で整理【病院薬剤師】</a></figcaption>
+                    </figure>
+                </div>
+            </details>
+            <details>
+                <summary>YouTubeの新しい動画</summary>
+                <div class="playlist">
+                    <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUZJxhrImPZKKjtUGoapUoYg"
+                        title="アースキー AI薬剤師と学ぶ（YouTube）の新しい動画" loading="lazy"
+                        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </details>
+            <details id="video-resources">
+                <summary id="video-resources-title">動画の図解・制作の記録</summary>
+                <ul class="video-resources-list" id="latest-short-diagrams">
+                    <li>
+                        <a href="https://substack.com/@earthkey/note/c-386996189">
+                            <span class="video-resources-date"><time datetime="2026-11-16">11月16日</time> 朝</span>
+                            <span class="video-resources-name">医療AIに何を頼む？ 今日は下書き一つに絞る</span>
+                            <span class="video-resources-action">図解を見る <span aria-hidden="true">→</span></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://substack.com/@earthkey/note/c-386996664">
+                            <span class="video-resources-date"><time datetime="2026-11-16">11月16日</time> 昼</span>
+                            <span class="video-resources-name">伸びない日の物差しを一つに｜ボアリング戦略</span>
+                            <span class="video-resources-action">図解を見る <span aria-hidden="true">→</span></span>
+                        </a>
+                    </li>
+                </ul>
+                <a class="more" href="./short-diagrams/">過去の図解一覧を見る <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </details>
+            <nav class="channels" aria-label="発信チャンネル">
+                <a href="https://earthkey.substack.com/?utm_source=earthkey_lp">Substack</a>
+                <a href="https://x.com/EarthGigantea">X</a>
+                <a href="https://www.youtube.com/@CureRain">YouTube</a>
+                <a href="https://note.com/rain_cure">note</a>
+                <a href="https://open.spotify.com/show/7LGLjfiuN0KRHUEuDtuksG">Podcast（Spotify）</a>
+                <a href="https://www.instagram.com/earthkey_ph_blogger/">Instagram</a>
+                <a href="https://www.threads.com/@earthkey_ph_blogger">Threads</a>
+                <a href="blog/index.html">ブログ</a>
+            </nav>
+        </section>
 
-    <!-- スクロール連動フェードイン（2026-08-05追加） -->
-    <script>
-        (function () {
-            const targets = document.querySelectorAll(
-                '.page-sections .card, .page-sections .section > h2, .page-sections .section > h3, .page-sections .section > p'
-            );
-            if (!targets.length) return;
+        <section class="wrap section about" id="about" aria-labelledby="about-title">
+            <div>
+                <h2 id="about-title">アースキーについて<span lang="en">Profile</span></h2>
+                <p id="story">事務作業に追われて、患者さんと向き合う時間が減っていく。病院薬剤師として感じたもどかしさが、AIを試し始めたきっかけです。</p>
+                <p>現場で気づいたことやAIを試した記録を記事・動画にし、NinjaDAOではゲームやイラストも作っています。</p>
+                <div class="profile-links">
+                    <a class="more" href="about.html">詳しいプロフィール <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                    <a class="more" href="card/">デジタル名刺 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                </div>
+            </div>
+            <figure>
+                <video controls playsinline preload="none" poster="assets/lp-intro/lp-intro-poster.jpg"
+                    width="720" height="1280" aria-label="病院薬剤師アースキーの自己紹介、字幕付き、約75秒">
+                    <source src="assets/lp-intro/lp-intro.mp4" type="video/mp4">
+                    <a href="assets/lp-intro/lp-intro.mp4">自己紹介動画を開く（MP4）</a>
+                </video>
+                <figcaption>自己紹介動画（約75秒）</figcaption>
+            </figure>
+        </section>
 
-            // 動きを減らす設定なら何もしない（CSS側でも無効化済み）
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        <section id="contact" class="wrap section contact" aria-labelledby="contact-title">
+            <div>
+                <h2 id="contact-title">お問い合わせ<span lang="en">Contact</span></h2>
+                <p>取材、AI活用、制作のご相談を承ります。</p>
+            </div>
+            <div class="actions">
+                <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSebg3fvqJ4oOa0N0TdjCHtpiNYXuc8npVpRDbAmGXsQX_zgVQ/viewform?usp=header" target="_blank" rel="noopener noreferrer">
+                    お問い合わせフォーム <svg class="icon out" aria-hidden="true"><use href="#external"/></svg>
+                </a>
+                <a class="more" href="https://x.com/EarthGigantea" target="_blank" rel="noopener noreferrer">Xで連絡する <svg class="icon out" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+        </section>
+    </main>
 
-            targets.forEach(function (el, i) {
-                el.classList.add('reveal');
-                const d = i % 3;
-                if (d) el.classList.add('d' + d);
-            });
-
-            if (!('IntersectionObserver' in window)) {
-                targets.forEach(function (el) { el.classList.add('is-visible'); });
-                return;
-            }
-
-            const io = new IntersectionObserver(function (entries) {
-                entries.forEach(function (entry) {
-                    if (!entry.isIntersecting) return;
-                    entry.target.classList.add('is-visible');
-                    io.unobserve(entry.target);
-                });
-            }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
-
-            // 初期状態（opacity:0）をブラウザに確定させてから監視を始める。
-            // 同じフレームで is-visible を足すとトランジションが走らず、
-            // 「動いていないように見える」原因になる。
-            requestAnimationFrame(function () {
-                requestAnimationFrame(function () {
-                    targets.forEach(function (el) { io.observe(el); });
-                });
-            });
-        })();
-
-        /* 「TOPへ戻る」は、1画面ぶんスクロールしてから出す。
-           2026-08-29 金継ぎ診断: ページ最上部でこのボタンがヒーローの紹介文に重なり、
-           画素検査で比3.98（床4.5）の違反になっていた（elementFromPoint で実測）。
-           戻る先が無い位置で本文を隠すのは損しかないので、出す条件を付けた。 */
-        (function () {
-            const btn = document.querySelector('.back-to-top');
-            if (!btn) return;
-            const show = function () {
-                btn.classList.toggle('is-shown', window.scrollY > window.innerHeight * 0.6);
-            };
-            show();
-            window.addEventListener('scroll', show, { passive: true });
-            window.addEventListener('resize', show, { passive: true });
-        })();
-    </script>
+    <footer>
+        <div class="wrap">
+            <a href="index.html">© EarthKey</a>
+            <a href="legal/tokutei.html">特定商取引法に基づく表記</a>
+            <a href="legal/privacy.html">プライバシーポリシー</a>
+            <a class="to-top" href="#top">ページ上部へ ↑</a>
+        </div>
+    </footer>
 </body>
-
 </html>
